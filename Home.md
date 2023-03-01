@@ -1,4 +1,4 @@
-# Sf Inspecor wiki summary
+# Sf Inspector wiki summary
 
 * [Home](./wiki)
 * [Data Import](./Data-Import)
