@@ -1,7 +1,6 @@
 ## Summary
 See the following pages
 
-* [Home](./wiki)
 * [Data Import](./Data-Import)
 * [Data Export](./Data-Export)
 * [Popup](./Popup)
