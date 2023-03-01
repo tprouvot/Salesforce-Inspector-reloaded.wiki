@@ -1,5 +1,5 @@
-* [Home](./wiki/Home)
-* Data Import
-* Data Export
-* Popup
-  * From a record
+* [Home](./wiki)
+* [Data Import](./wiki/Data-Import)
+* [Data Export](./wiki/Data-Export)
+* [Popup](./wiki/Popup)
+  * [From a record](./wiki/On-a-record)
