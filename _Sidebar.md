@@ -3,3 +3,4 @@
 * [Data Export](./Data-Export)
 * [Popup](./Popup)
 * [Show all data](./Show-all-data)
+* [How to](./How-to)
