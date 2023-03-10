@@ -6,6 +6,7 @@ See the following pages
 * [Popup](./Popup)
   * [From a record](./On-a-record)
 * [Show all data](./Show-all-data)
+* [How to](./How-to)
 
 ## List of changes
 [Implemented features / bug fixes](https://github.com/tprouvot/Chrome-Salesforce-inspector/blob/master/CHANGES.md)
