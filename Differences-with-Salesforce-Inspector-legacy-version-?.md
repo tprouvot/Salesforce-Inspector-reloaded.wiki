@@ -31,7 +31,7 @@ Version 1.13
 
 * [Sticked table header to the top on export](https://github.com/tprouvot/Chrome-Salesforce-inspector/issues/10)
 * Add label to saved query and sort list.
-* Remove extra comma when autocomplete query in data export, or select a field from suggested fields juste before 'FROM' keyword.
+* Remove extra comma when autocomplete query in data export, or select a field from suggested fields just before 'FROM' keyword.
 
 <img alt="Latest comma" src="https://github.com/tprouvot/Chrome-Salesforce-inspector/blob/master/docs/screenshots/7_latest_comma.png" height="100">
 
