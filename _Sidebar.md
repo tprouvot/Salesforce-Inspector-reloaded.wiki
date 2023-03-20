@@ -4,3 +4,4 @@
 * [Popup](./Popup)
 * [Show all data](./Show-all-data)
 * [How to](./How-to)
+  * [Use Sf Inspector with a connected app](./How-to#use-sf-inspector-with-a-connected-app)
