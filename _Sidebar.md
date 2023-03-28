@@ -1,4 +1,4 @@
-* [Home](./wiki)
+* [Home](./)
 * [Differences with Salesforce Inspector legacy version](./Differences-with-Salesforce-Inspector-legacy-version-%3F)
 * [Data Import](./Data-Import)
 * [Data Export](./Data-Export)
