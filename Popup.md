@@ -4,7 +4,12 @@
 
 Links available
 
-<img src="https://user-images.githubusercontent.com/35368290/221604888-8ee7f007-8a92-402c-8239-435dc4938bae.png" width="279">
+* Contact : SObject details
+* Fields: SObject fields
+* Record Types: SObject record types
+* Object List: SObject list
+
+<img width="277" alt="image" src="https://user-images.githubusercontent.com/35368290/231756531-f55024d2-59df-4f8c-ab30-1c0687127057.png">
 
 ## From User tab
 
