@@ -1,5 +1,5 @@
 
-## Use Sf Inspector with a connected app
+## Use Sf Inspector with a connected app on Chrome
 
 
 -----
